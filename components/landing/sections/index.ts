@@ -1,0 +1,5 @@
+export { HeroSection } from "./hero-section"
+export { ActionSection } from "./action-section"
+export { ActionFlowSection } from "./action-flow-section"
+export { UtilitiesSection } from "./utilities-section"
+export { TokenomicsSection } from "./tokenomics-section"

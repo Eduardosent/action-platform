@@ -1,0 +1,231 @@
+{
+  "Landing": {
+    "Navbar": {
+      "project_name": "ACTION",
+      "badge": "Acceso Alfa",
+      "menu_language": "Idioma"
+    },
+    "Hero": {
+      "badge": "Protocolo RWA en Solana",
+      "launch_schedule": "Lanzamiento programado: Q1 2026",
+      "title_1_start": "Ativos Reales.",
+      "title_1_end": "Rendimiento Real.",
+      "title_2_start": "Democratiza la",
+      "title_2_end": "Economía.",
+      "title_3_start": "Descentraliza las",
+      "title_3_end": "Inversiones.",
+      "description": "Action permite invertir en proyectos productivos y bienes raíces tokenizados. Sin burocracia bancaria. Respaldado por smart contracts auditables.",
+      "features": {
+        "backed_assets": "Inversiones Respaldadas por Propiedades",
+        "funded_projects": "Proyectos Financiados",
+        "dynamic_invest": "Dinamización de las Inversiones",
+        "open_access": "Cualquiera Puede Invertir"
+      }
+    },
+    "Form": {
+      "title": "Preventa Action",
+      "subtitle": "Asegura tu asignación de $ACT hoy mismo.",
+      "email_label": "CORREO",
+      "email_placeholder": "tu@correo.com",
+      "amount_label": "TENGO INTERÉS EN INVERTIR (USD)",
+      "cta_button": "Unirse a la Espera",
+      "update_button": "Actualizar Monto",
+      "cta_loading": "Procesando...",
+      "success_title": "¡Lugar Reservado!",
+      "update_title": "¡Monto Actualizado!",
+      "success_msg": "Hemos registrado tu interés. Te contactaremos a",
+      "update_msg": "Tu nuevo monto de interés ha sido actualizado para",
+      "registered_email": "Email Registrado",
+      "current_interest": "Interés Actual",
+      "investment_limits": "Mínimo: $10 USD • Máximo: $10,000 USD",
+      "back": "Volver",
+      "retry": "Registrar otro",
+      "already_registered_title": "Ya estás en la lista",
+      "already_registered_msg": "Tu correo ya está registrado. Puedes actualizar tu monto de interés aquí:",
+      "use_different_email": "Usar otro correo electrónico",
+      "errors": {
+        "connection": "Error de conexión.",
+        "duplicate": "Este correo ya está registrado.",
+        "limit": "El monto debe ser mayor a $10 USD y menor a $10,000 USD"
+      },
+      "security": "Datos Protegidos",
+      "follow_us_prompt": "Mantente al tanto en nuestras redes Sociales",
+      "follow_us_on": "Síguenos en {name}"
+    },
+    "ActionSection": {
+      "subtitle": "La Plataforma que Conecta Cadenas de Suministro y Capital",
+      "title": "¿Qué es Action?",
+      "description": "Action es una plataforma revolucionaria que descentraliza las inversiones, permitiendo que inversores minoristas y de cualquier parte del mundo puedan invertir en proyectos y acciones respaldadas por propiedades, negocios y activos reales. Democratizamos el acceso a oportunidades de inversión que antes estaban reservadas solo para grandes capitales, tokenizando activos del mundo real y conectando directamente a administradores de proyectos con inversores globales.",
+      "features": {
+        "feature_1_title": "Administradores e Inversores",
+        "feature_1_description_part_1": "Conecta a Administradores de Proyectos (quienes buscan financiación) con Inversores minoristas y mayoristas (quienes buscan oportunidades) a nivel global, ",
+        "feature_1_description_part_2": "democratizando el acceso a activos reales.",
+        "feature_2_title": "ACT: La Llave del Ecosistema",
+        "feature_2_description_part_1": "El token nativo ",
+        "feature_2_description_part_2": "$ACT",
+        "feature_2_description_part_3": " es la llave. Es necesario tener $ACT en stake para que tanto Administradores puedan buscar financiación como Inversores puedan participar en la compra de tokens de proyecto y recibir dividendos. También otorga Gobernanza.",
+        "feature_3_title": "Tokenización de Activos Reales",
+        "feature_3_description_part_1": "Action tokeniza ",
+        "feature_3_description_part_2": "Activos del Mundo Real (RWA)",
+        "feature_3_description_part_3": " como bienes raíces, negocios locales y empresas en crecimiento, creando Tokens de Proyecto (PT). Cada PT representa una fracción de un activo real y da derecho a ganancias.",
+        "feature_4_title": "Lanzamiento y Enfoque Regional",
+        "feature_4_description_part_1": "Action iniciará sus operaciones como empresa durante el ",
+        "feature_4_description_part_2": "Q1-Q2 de 2026",
+        "feature_4_description_part_3": ". Aunque su mercado es global, comenzará con un enfoque inicial en la región de El Salvador y Latinoamérica."
+      }
+    },
+    "ActionFlowSection": {
+      "header": {
+        "badge": "Ecosistema ACTION",
+        "title_part_1": "Flujo de Inversión ",
+        "title_part_2": "Tokenizada",
+        "description": "Sistema transparente de tokenización de activos reales con distribución proporcional de rendimientos"
+      },
+      "svg": {
+        "entities": {
+          "project_title": "PROYECTO",
+          "project_subtitle": "Activos tokenizados",
+          "action_title": "ACTION",
+          "action_subtitle": "Tokeniza • Aprueba • Distribuye",
+          "investor_title": "INVERSOR",
+          "investor_subtitle": "Compra PT / Recibe ganancias",
+          "manager_title": "ADMINISTRADOR",
+          "manager_subtitle": "Gestiona y ejecuta"
+        },
+        "steps": {
+          "step_1_title": "1. Buscar financiamiento",
+          "step_1_subtitle": "Admin presenta proyecto",
+          "step_2_title": "2. Aprueba proyecto",
+          "step_2_subtitle": "Tokeniza en PT",
+          "step_3_title": "3. Compra tokens PT",
+          "step_3_subtitle": "Respaldados por activos",
+          "step_4_title": "4. Retira financiamiento",
+          "step_4_subtitle": "Para ejecutar el proyecto",
+          "step_5_title": "5. Deposita ganancias",
+          "step_5_subtitle": "Del proyecto ejecutado",
+          "step_6_title": "6. Distribuye ganancias",
+          "step_6_subtitle": "Según % de tokens PT"
+        },
+        "legend": {
+          "investment_flow": "Flujo de inversión",
+          "profit_distribution": "Distribución de ganancias"
+        }
+      }
+    },
+    "Utilities": {
+      "header_title": "Utilidades",
+      "list": {
+        "core": {
+          "title": "ACTION CORE",
+          "description": "El corazón de la plataforma. Gestiona todo el flujo de creación de proyectos y conecta con inversores."
+        },
+        "stake": {
+          "title": "STAKE",
+          "description": "Los stakers reciben recompensas por confiar en el futuro del proyecto y asegurar la red."
+        },
+        "rewards": {
+          "title": "ACTION REWARDS",
+          "description": "Bonus exclusivo donde los stakers reciben una parte de las ganancias globales de Action Platform."
+        },
+        "market": {
+          "title": "MARKET",
+          "description": "Mercado líquido secundario para comprar y vender tokens de proyectos financiados."
+        },
+        "governance": {
+          "title": "GOBERNANZA",
+          "description": "Poder de decisión. Los stakers votan cambios importantes en Action Platform."
+        }
+      }
+    },
+    "Tokenomics": {
+      "system_status": "Sistema Online",
+      "header_title": "TOKENOMICS",
+      "header_description_part_1": "La arquitectura económica de",
+      "header_description_part_2": "Action Protocol",
+      "header_description_part_3": "Diseñado para máxima eficiencia, sostenibilidad y acumulación de valor.",
+      "stats": {
+        "total_supply": "Suministro Total",
+        "ticker_symbol": "Símbolo Ticker"
+      },
+      "distribution": {
+        "title": "Distribución de Suministro",
+        "allocations": {
+          "public_ico": {
+            "name": "ICO Público",
+            "description": "Distribución inicial a la comunidad."
+          },
+          "staking_rewards": {
+            "name": "Recompensas Staking",
+            "description": "Incentivos por seguridad de red y stakers."
+          },
+          "strategic_vault": {
+            "name": "Bóveda Estratégica",
+            "description": "Liquidez para DEX/CEX y necesidades estratégicas."
+          },
+          "development": {
+            "name": "Desarrollo",
+            "description": "Crecimiento futuro del proyecto y financiación de desarrolladores."
+          },
+          "founders": {
+            "name": "Fundadores",
+            "description": "Incentivación del equipo principal."
+          }
+        }
+      },
+      "vesting": {
+        "title": "Calendario de Adquisición (Vesting)",
+        "pool_header": "Fondo",
+        "cliff_header": "Cliff",
+        "vest_header": "Adquisición (Vest)",
+        "stages": {
+          "development": {
+            "stage": "Desarrollo",
+            "tge_unlock": "0%",
+            "cliff_period": "3 Meses",
+            "vesting_period": "50 Meses (Lineal)"
+          },
+          "founders": {
+            "stage": "Fundadores",
+            "tge_unlock": "0%",
+            "cliff_period": "12 Meses",
+            "vesting_period": "50 Meses (Lineal)"
+          },
+          "strategic_vault": {
+            "stage": "Bóveda Estratégica",
+            "tge_unlock": "Líquido",
+            "cliff_period": "Ninguno",
+            "vesting_period": "Mandato de Market Maker"
+          },
+          "public_ico": {
+            "stage": "ICO Público",
+            "tge_unlock": "100%",
+            "cliff_period": "Ninguno",
+            "vesting_period": "Totalmente Desbloqueado"
+          },
+          "staking": {
+            "stage": "Staking",
+            "tge_unlock": "0%",
+            "cliff_period": "Ninguno",
+            "vesting_period": "Curva de Emisión"
+          }
+        }
+      }
+    },
+    "Footer": {
+      "slogan_democratize": "Democratizando el acceso a inversiones reales y tokenizadas.",
+      "header_ecosystem": "Ecosistema",
+      "header_info": "Información",
+      "header_community": "Comunidad",
+      "nav_investments": "Proyectos",
+      "nav_staking": "Staking ACT",
+      "nav_marketplace": "Marketplace / DEX",
+      "nav_governance": "Gobernanza",
+      "legal_terms": "Términos de Servicio",
+      "legal_privacy": "Política de Privacidad",
+      "legal_risks": "Aviso de Riesgos",
+      "contact": "Contacto",
+      "all_rights_reserved": "Todos los derechos reservados.",
+      "tokenization_disclaimer": "Las inversiones tokenizadas conllevan riesgos."
+    }
+  }
+}

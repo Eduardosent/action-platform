@@ -1,0 +1,231 @@
+{
+  "Landing": {
+    "Navbar": {
+      "project_name": "ACTION",
+      "badge": "Alpha Access",
+      "menu_language": "Language"
+    },
+    "Hero": {
+      "badge": "RWA Protocol on Solana",
+      "launch_schedule": "Scheduled Launch: Q1 2026",
+      "title_1_start": "Real Assets.",
+      "title_1_end": "Real Yield.",
+      "title_2_start": "Democratize the",
+      "title_2_end": "Economy.",
+      "title_3_start": "Decentralize",
+      "title_3_end": "Investments.",
+      "description": "Action allows you to invest in productive projects and tokenized real estate. No banking bureaucracy. Backed by auditable smart contracts.",
+      "features": {
+        "backed_assets": "Property-Backed Investments",
+        "funded_projects": "Funded Projects",
+        "dynamic_invest": "Investment Dynamization",
+        "open_access": "Anyone Can Invest"
+      }
+    },
+    "Form": {
+      "title": "Action Presale",
+      "subtitle": "Secure your $ACT allocation today.",
+      "email_label": "EMAIL",
+      "email_placeholder": "your@email.com",
+      "amount_label": "I AM INTERESTED IN INVESTING (USD)",
+      "cta_button": "Join the Waitlist",
+      "update_button": "Update Amount",
+      "cta_loading": "Processing...",
+      "success_title": "Spot Reserved!",
+      "update_title": "Amount Updated!",
+      "success_msg": "We have registered your interest. We will contact you at",
+      "update_msg": "Your new interest amount has been updated for",
+      "registered_email": "Registered Email",
+      "current_interest": "Current Interest",
+      "investment_limits": "Minimum: $10 USD • Maximum: $10,000 USD",
+      "back": "Back",
+      "retry": "Register another",
+      "already_registered_title": "You're already on the list",
+      "already_registered_msg": "Your email is already registered. You can update your interest amount here:",
+      "use_different_email": "Use a different email address",
+      "errors": {
+        "connection": "Connection error.",
+        "duplicate": "This email is already registered.",
+        "limit": "The amount must be greater than $10 USD and less than $10,000 USD"
+      },
+      "security": "Protected Data",
+      "follow_us_prompt": "Stay updated on our Social Networks",
+      "follow_us_on": "Follow us on {name}"
+    },
+    "ActionSection": {
+      "subtitle": "The Platform Connecting Supply Chains and Capital",
+      "title": "What is Action?",
+      "description": "Action is a revolutionary platform that decentralizes investments, allowing retail investors from anywhere in the world to invest in projects and shares backed by properties, local businesses, and real assets. We democratize access to investment opportunities previously reserved only for large capital, tokenizing real-world assets and directly connecting project managers with global investors.",
+      "features": {
+        "feature_1_title": "Managers and Investors",
+        "feature_1_description_part_1": "Connects Project Managers (seeking financing) with retail and institutional Investors (seeking opportunities) globally, ",
+        "feature_1_description_part_2": "democratizing access to real assets.",
+        "feature_2_title": "ACT: The Key to the Ecosystem",
+        "feature_2_description_part_1": "The native token ",
+        "feature_2_description_part_2": "$ACT",
+        "feature_2_description_part_3": " is the key. Staking $ACT is required for Managers to seek funding and for Investors to participate in purchasing project tokens and receiving dividends. It also grants Governance.",
+        "feature_3_title": "Real World Asset Tokenization",
+        "feature_3_description_part_1": "Action tokenizes ",
+        "feature_3_description_part_2": "Real World Assets (RWA)",
+        "feature_3_description_part_3": " such as real estate, local businesses, and growing companies, creating Project Tokens (PT). Each PT represents a fraction of a real asset and entitles the holder to earnings.",
+        "feature_4_title": "Launch and Regional Focus",
+        "feature_4_description_part_1": "Action will begin operations as a company during ",
+        "feature_4_description_part_2": "Q1-Q2 2026",
+        "feature_4_description_part_3": ". Although its market is global, it will begin with an initial focus on the El Salvador and Latin American region."
+      }
+    },
+    "ActionFlowSection": {
+      "header": {
+        "badge": "ACTION Ecosystem",
+        "title_part_1": "Tokenized ",
+        "title_part_2": "Investment Flow",
+        "description": "Transparent real-world asset tokenization system with proportional yield distribution"
+      },
+      "svg": {
+        "entities": {
+          "project_title": "PROJECT",
+          "project_subtitle": "Tokenized assets",
+          "action_title": "ACTION",
+          "action_subtitle": "Tokenize • Approve • Distribute",
+          "investor_title": "INVESTOR",
+          "investor_subtitle": "Buy PT / Receive earnings",
+          "manager_title": "MANAGER",
+          "manager_subtitle": "Manage and execute"
+        },
+        "steps": {
+          "step_1_title": "1. Seek financing",
+          "step_1_subtitle": "Manager presents project",
+          "step_2_title": "2. Approve project",
+          "step_2_subtitle": "Tokenize into PT",
+          "step_3_title": "3. Buy PT tokens",
+          "step_3_subtitle": "Backed by assets",
+          "step_4_title": "4. Withdraw financing",
+          "step_4_subtitle": "To execute the project",
+          "step_5_title": "5. Deposit earnings",
+          "step_5_subtitle": "From executed project",
+          "step_6_title": "6. Distribute earnings",
+          "step_6_subtitle": "Based on % of PT tokens"
+        },
+        "legend": {
+          "investment_flow": "Investment flow",
+          "profit_distribution": "Profit distribution"
+        }
+      }
+    },
+    "Utilities": {
+      "header_title": "Utilities",
+      "list": {
+        "core": {
+          "title": "ACTION CORE",
+          "description": "The heart of the platform. Manages the entire project creation flow and connects with investors."
+        },
+        "stake": {
+          "title": "STAKE",
+          "description": "Stakers receive rewards for trusting the project's future and securing the network."
+        },
+        "rewards": {
+          "title": "ACTION REWARDS",
+          "description": "Exclusive bonus where stakers receive a portion of the Action Platform's global profits."
+        },
+        "market": {
+          "title": "MARKET",
+          "description": "Secondary liquid market to buy and sell tokens from funded projects."
+        },
+        "governance": {
+          "title": "GOVERNANCE",
+          "description": "Decision power. Stakers vote on important changes to the Action Platform."
+        }
+      }
+    },
+    "Tokenomics": {
+      "system_status": "System Online",
+      "header_title": "TOKENOMICS",
+      "header_description_part_1": "The economic architecture of",
+      "header_description_part_2": "Action Protocol",
+      "header_description_part_3": "Designed for maximum efficiency, sustainability, and value accumulation.",
+      "stats": {
+        "total_supply": "Total Supply",
+        "ticker_symbol": "Ticker Symbol"
+      },
+      "distribution": {
+        "title": "Supply Distribution",
+        "allocations": {
+          "public_ico": {
+            "name": "Public ICO",
+            "description": "Initial distribution to the community."
+          },
+          "staking_rewards": {
+            "name": "Staking Rewards",
+            "description": "Incentives for network security and stakers."
+          },
+          "strategic_vault": {
+            "name": "Strategic Vault",
+            "description": "Liquidity for DEX/CEX and strategic needs."
+          },
+          "development": {
+            "name": "Development",
+            "description": "Future project growth and developer funding."
+          },
+          "founders": {
+            "name": "Founders",
+            "description": "Core team incentivization."
+          }
+        }
+      },
+      "vesting": {
+        "title": "Vesting Schedule",
+        "pool_header": "Pool",
+        "cliff_header": "Cliff",
+        "vest_header": "Vest",
+        "stages": {
+          "development": {
+            "stage": "Development",
+            "tge_unlock": "0%",
+            "cliff_period": "3 Months",
+            "vesting_period": "50 Months (Linear)"
+          },
+          "founders": {
+            "stage": "Founders",
+            "tge_unlock": "0%",
+            "cliff_period": "12 Months",
+            "vesting_period": "50 Months (Linear)"
+          },
+          "strategic_vault": {
+            "stage": "Strategic Vault",
+            "tge_unlock": "Liquid",
+            "cliff_period": "None",
+            "vesting_period": "Market Maker Mandate"
+          },
+          "public_ico": {
+            "stage": "Public ICO",
+            "tge_unlock": "100%",
+            "cliff_period": "None",
+            "vesting_period": "Fully Unlocked"
+          },
+          "staking": {
+            "stage": "Staking",
+            "tge_unlock": "0%",
+            "cliff_period": "None",
+            "vesting_period": "Emission Curve"
+          }
+        }
+      }
+    },
+    "Footer": {
+      "slogan_democratize": "Democratizing access to real and tokenized investments.",
+      "header_ecosystem": "Ecosystem",
+      "header_info": "Information",
+      "header_community": "Community",
+      "nav_investments": "Projects",
+      "nav_staking": "ACT Staking",
+      "nav_marketplace": "Marketplace / DEX",
+      "nav_governance": "Governance",
+      "legal_terms": "Terms of Service",
+      "legal_privacy": "Privacy Policy",
+      "legal_risks": "Risk Disclosure",
+      "contact": "Contact",
+      "all_rights_reserved": "All rights reserved.",
+      "tokenization_disclaimer": "Tokenized investments carry risks."
+    }
+  }
+}

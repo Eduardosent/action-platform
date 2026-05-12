@@ -1,0 +1,1 @@
+export type{ WaitingListFormType } from "./forms/waiting-list/waiting-list-form"

@@ -1,0 +1,1 @@
+export type { GetProjectsParams } from './get-projects-params'
